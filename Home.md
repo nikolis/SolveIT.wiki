@@ -20,7 +20,7 @@ The pre proccessing has the following functionality:
    
    Example:
    Original Image 
-
+![](https://plus.google.com/photos/100467149411430688930/albums/6117214438060812721/6117214441658063954?banner=pwa&pid=6117214441658063954&oid=100467149411430688930)
 
 
   

@@ -20,7 +20,13 @@ The pre proccessing has the following functionality:
    
    Example:
    Original Image:
-![](https://plus.google.com/photos/100467149411430688930/albums/6117214438060812721/6117214441658063954?banner=pwa&pid=6117214441658063954&oid=100467149411430688930)
 
-  
+![](https://github.com/nikolis/SolveIT/blob/master/imagestest/download.jpg)
+
+  Gray Image Using Averaging method:
+
+![](https://github.com/nikolis/SolveIT/blob/master/imagestest/grayAVG.jpg)
+
+  Grau Image Using luminance method:
+![](https://github.com/nikolis/SolveIT/blob/master/imagestest/gray.jpg)
 

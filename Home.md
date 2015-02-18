@@ -18,8 +18,10 @@ The pre proccessing has the following functionality:
    luminance method, the  luminance method plays off the fact that cone density in the human eye is not uniform     
    across colors. Humans perceive green more strongly than red, and red more strongly than blue.
    
-   Example:
-  Original Image:
+  Example:
+  
+
+Original Image:
 
 ![](https://github.com/nikolis/SolveIT/blob/master/imagestest/download.jpg)
 

@@ -1,5 +1,2 @@
-Welcome to the SolveIT wiki!
-
-What SolveIT is
-
+<h1> Welcome to SolveIT wiki !</h1>
 

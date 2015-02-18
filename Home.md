@@ -19,9 +19,8 @@ The pre proccessing has the following functionality:
    across colors. Humans perceive green more strongly than red, and red more strongly than blue.
    
    Example:
-   Original Image 
+   Original Image:
 ![](https://plus.google.com/photos/100467149411430688930/albums/6117214438060812721/6117214441658063954?banner=pwa&pid=6117214441658063954&oid=100467149411430688930)
-
 
   
 
